@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/price-of-subtraction. This repository is kept as a read-only archive.
+
 # The price of subtraction for the assignment problem
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
